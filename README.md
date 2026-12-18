@@ -1,11 +1,19 @@
-# Hi, I'm Vardhini 👋
+# Hi, I'm Harsha Vardhini 👋
 
-🌱 I'm learning **[what you're learning]**  
-💻 I'm working on **[a project or topic]**  
-📫 Reach me at **[your preferred contact method]**
+🎓 CSE student specializing in Cyber Security  
+🌱 Learning Python, SQL, web development, and cybersecurity  
+💻 Building **DocChat**, an app for asking questions about documents  
+📫 Email: [vardhinih66@gmail.com](mailto:vardhinih66@gmail.com)
 
-## Skills I'm learning
-[Python] · [HTML] · [CSS] · [add yours]
+## Skills
 
-## Projects
-- **[Project name]** — [one-line description]
+**Languages:** Python · C · SQL · JavaScript · HTML · CSS  
+**Frameworks and libraries:** Flask · Django · Pandas · Matplotlib  
+**Tools:** Git · GitHub · VS Code · Jupyter Notebook
+
+## Featured Project
+
+### DocChat
+A document chat app that lets users ask questions about their documents.
+
+---
